@@ -21,6 +21,6 @@ This project integrates a general-purpose RV32I processor with a dedicated TinyL
 
 ## More
 
-Project write-up, photos, and demos: https://jackson3231.github.io
+Project write-up, photos, and demos: https://jacksonchen-tw.github.io
 
 > Source code and design files will be added after cleanup.
